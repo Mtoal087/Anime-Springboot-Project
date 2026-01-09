@@ -1,0 +1,86 @@
+2026-01-05 20:46:39.629 CST [32080] LOG:  starting PostgreSQL 18.1 (Postgres.app) on aarch64-apple-darwin23.6.0, compiled by Apple clang version 15.0.0 (clang-1500.3.9.4), 64-bit
+2026-01-05 20:46:39.631 CST [32080] LOG:  listening on IPv6 address "::1", port 5432
+2026-01-05 20:46:39.631 CST [32080] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-01-05 20:46:39.631 CST [32080] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5432"
+2026-01-05 20:46:39.633 CST [32086] LOG:  database system was shut down at 2026-01-05 20:46:39 CST
+2026-01-05 20:46:39.634 CST [32080] LOG:  database system is ready to accept connections
+2026-01-05 20:51:39.636 CST [32084] LOG:  checkpoint starting: time
+2026-01-05 20:51:44.834 CST [32178] ERROR:  syntax error at or near "WHERE" at character 1
+2026-01-05 20:51:44.834 CST [32178] STATEMENT:  WHERE schema_name = 'animeinput';
+2026-01-05 20:52:24.044 CST [32178] ERROR:  unrecognized configuration parameter "searchpath"
+2026-01-05 20:52:24.044 CST [32178] STATEMENT:  set searchpath to animeinput;
+2026-01-05 20:53:20.050 CST [32178] WARNING:  there is no transaction in progress
+2026-01-05 20:53:32.536 CST [32178] ERROR:  column "matt" does not exist at character 8
+2026-01-05 20:53:32.536 CST [32178] STATEMENT:  select matt;
+2026-01-05 20:54:12.745 CST [32178] ERROR:  schema "anime" does not exist at character 28
+2026-01-05 20:54:12.745 CST [32178] STATEMENT:  CREATE TABLE IF NOT EXISTS anime.anime (
+	    mal_id        INTEGER PRIMARY KEY,
+	    title         TEXT NOT NULL,
+	    title_english TEXT,
+	    type          TEXT,
+	    source        TEXT,
+	    episodes      INTEGER,
+	    status        TEXT,
+	    score         NUMERIC,
+	    rank          INTEGER,
+	    popularity    INTEGER,
+	    members       INTEGER,
+	    favorites     INTEGER,
+	    synopsis      TEXT,
+	    image_url     TEXT,
+	    api_url       TEXT
+	);
+2026-01-05 20:54:57.753 CST [32084] LOG:  checkpoint complete: wrote 1958 buffers (12.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=198.093 s, sync=0.018 s, total=198.117 s; sync files=623, longest=0.001 s, average=0.001 s; distance=9206 kB, estimate=9206 kB; lsn=0/20B2428, redo lsn=0/2084B10
+2026-01-05 21:00:24.680 CST [32288] ERROR:  role "your_username" does not exist
+2026-01-05 21:00:24.680 CST [32288] STATEMENT:  ALTER ROLE your_username
+	SET search_path = animeinput, public;
+2026-01-05 21:01:14.735 CST [32288] ERROR:  syntax error at or near "table" at character 31
+2026-01-05 21:01:14.735 CST [32288] STATEMENT:  select * from anime
+	
+	truncate table anime;
+2026-01-05 21:01:39.705 CST [32084] LOG:  checkpoint starting: time
+2026-01-05 21:01:44.290 CST [32084] LOG:  checkpoint complete: wrote 45 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=4.571 s, sync=0.010 s, total=4.586 s; sync files=42, longest=0.001 s, average=0.001 s; distance=185 kB, estimate=8304 kB; lsn=0/20B30B8, redo lsn=0/20B3060
+2026-01-05 21:04:08.286 CST [33453] FATAL:  role "username" does not exist
+2026-01-05 21:06:39.289 CST [32084] LOG:  checkpoint starting: time
+2026-01-05 21:06:39.397 CST [32084] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.102 s, sync=0.001 s, total=0.108 s; sync files=1, longest=0.001 s, average=0.001 s; distance=2 kB, estimate=7474 kB; lsn=0/20B3AF0, redo lsn=0/20B3A98
+2026-01-05 21:11:57.043 CST [33932] FATAL:  role "username" does not exist
+2026-01-05 21:13:07.136 CST [34277] FATAL:  database "yourdb" does not exist
+2026-01-05 21:16:39.394 CST [32084] LOG:  checkpoint starting: time
+2026-01-05 21:16:40.110 CST [32084] LOG:  checkpoint complete: wrote 7 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.711 s, sync=0.002 s, total=0.717 s; sync files=5, longest=0.001 s, average=0.001 s; distance=34 kB, estimate=6730 kB; lsn=0/20BC5E0, redo lsn=0/20BC588
+2026-01-07 18:35:04.578 CST [32084] LOG:  checkpoint starting: time
+2026-01-07 18:35:12.170 CST [32084] LOG:  checkpoint complete: wrote 75 buffers (0.5%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=7.585 s, sync=0.002 s, total=7.593 s; sync files=13, longest=0.001 s, average=0.001 s; distance=620 kB, estimate=6119 kB; lsn=0/217BAA0, redo lsn=0/2157830
+2026-01-07 18:40:04.173 CST [32084] LOG:  checkpoint starting: time
+2026-01-07 18:40:37.323 CST [32084] LOG:  checkpoint complete: wrote 327 buffers (2.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=33.143 s, sync=0.002 s, total=33.151 s; sync files=16, longest=0.001 s, average=0.001 s; distance=2982 kB, estimate=5805 kB; lsn=0/2441290, redo lsn=0/2441200
+2026-01-07 18:45:04.326 CST [32084] LOG:  checkpoint starting: time
+2026-01-07 18:45:07.805 CST [32084] LOG:  checkpoint complete: wrote 34 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=3.468 s, sync=0.006 s, total=3.479 s; sync files=34, longest=0.001 s, average=0.001 s; distance=152 kB, estimate=5240 kB; lsn=0/2467418, redo lsn=0/24673C0
+2026-01-07 18:53:34.208 CST [32084] LOG:  checkpoint starting: time
+2026-01-07 18:54:27.484 CST [32084] LOG:  checkpoint complete: wrote 367 buffers (2.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=53.268 s, sync=0.002 s, total=53.276 s; sync files=16, longest=0.001 s, average=0.001 s; distance=3586 kB, estimate=5075 kB; lsn=0/27E7E78, redo lsn=0/27E7DE8
+2026-01-08 17:24:04.582 CST [32084] LOG:  checkpoint starting: time
+2026-01-08 17:24:44.118 CST [32084] LOG:  checkpoint complete: wrote 390 buffers (2.4%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=39.524 s, sync=0.007 s, total=39.536 s; sync files=22, longest=0.002 s, average=0.001 s; distance=4726 kB, estimate=5040 kB; lsn=0/2E99170, redo lsn=0/2C85920
+2026-01-08 17:29:04.120 CST [32084] LOG:  checkpoint starting: time
+2026-01-08 17:30:19.796 CST [32084] LOG:  checkpoint complete: wrote 747 buffers (4.6%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=75.668 s, sync=0.003 s, total=75.676 s; sync files=19, longest=0.001 s, average=0.001 s; distance=6448 kB, estimate=6448 kB; lsn=0/33174A0, redo lsn=0/32D1AF8
+2026-01-08 17:34:04.921 CST [32084] LOG:  checkpoint starting: time
+2026-01-08 17:34:49.420 CST [32084] LOG:  checkpoint complete: wrote 440 buffers (2.7%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=44.492 s, sync=0.004 s, total=44.499 s; sync files=19, longest=0.001 s, average=0.001 s; distance=4845 kB, estimate=6288 kB; lsn=0/3A0E378, redo lsn=0/378CFF0
+2026-01-08 17:39:04.421 CST [32084] LOG:  checkpoint starting: time
+2026-01-08 17:40:41.742 CST [32084] LOG:  checkpoint complete: wrote 962 buffers (5.9%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=97.314 s, sync=0.002 s, total=97.321 s; sync files=19, longest=0.001 s, average=0.001 s; distance=11556 kB, estimate=11556 kB; lsn=0/45DF758, redo lsn=0/42D6258
+2026-01-08 17:44:04.743 CST [32084] LOG:  checkpoint starting: time
+2026-01-08 17:45:24.025 CST [32084] LOG:  checkpoint complete: wrote 785 buffers (4.8%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=79.275 s, sync=0.002 s, total=79.283 s; sync files=15, longest=0.001 s, average=0.001 s; distance=6934 kB, estimate=11094 kB; lsn=0/4D5EEC8, redo lsn=0/499BAF0
+2026-01-08 17:49:04.026 CST [32084] LOG:  checkpoint starting: time
+2026-01-08 17:50:14.236 CST [32084] LOG:  checkpoint complete: wrote 693 buffers (4.2%), wrote 2 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=70.202 s, sync=0.003 s, total=70.210 s; sync files=15, longest=0.001 s, average=0.001 s; distance=7796 kB, estimate=10764 kB; lsn=0/529B770, redo lsn=0/5138D58
+2026-01-08 17:54:04.237 CST [32084] LOG:  checkpoint starting: time
+2026-01-08 17:55:09.137 CST [32084] LOG:  checkpoint complete: wrote 641 buffers (3.9%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=64.894 s, sync=0.003 s, total=64.901 s; sync files=16, longest=0.001 s, average=0.001 s; distance=5740 kB, estimate=10262 kB; lsn=0/57EF2F0, redo lsn=0/56D3F90
+2026-01-08 17:59:04.139 CST [32084] LOG:  checkpoint starting: time
+2026-01-08 18:00:07.789 CST [32084] LOG:  checkpoint complete: wrote 629 buffers (3.8%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=63.644 s, sync=0.002 s, total=63.650 s; sync files=16, longest=0.001 s, average=0.001 s; distance=5362 kB, estimate=9772 kB; lsn=0/60FE2F8, redo lsn=0/5C10978
+2026-01-08 18:04:04.789 CST [32084] LOG:  checkpoint starting: time
+2026-01-08 18:05:21.496 CST [32084] LOG:  checkpoint complete: wrote 760 buffers (4.6%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=76.703 s, sync=0.002 s, total=76.708 s; sync files=14, longest=0.001 s, average=0.001 s; distance=8036 kB, estimate=9598 kB; lsn=0/6514DA8, redo lsn=0/63E9D50
+2026-01-08 18:09:04.496 CST [32084] LOG:  checkpoint starting: time
+2026-01-08 18:10:25.927 CST [32084] LOG:  checkpoint complete: wrote 806 buffers (4.9%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=81.428 s, sync=0.001 s, total=81.432 s; sync files=16, longest=0.001 s, average=0.001 s; distance=7008 kB, estimate=9339 kB; lsn=0/6BA7380, redo lsn=0/6AC20D8
+2026-01-08 18:14:04.928 CST [32084] LOG:  checkpoint starting: time
+2026-01-08 18:14:41.621 CST [32084] LOG:  checkpoint complete: wrote 364 buffers (2.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=36.685 s, sync=0.003 s, total=36.693 s; sync files=15, longest=0.001 s, average=0.001 s; distance=3377 kB, estimate=8743 kB; lsn=0/6E70F80, redo lsn=0/6E0E888
+2026-01-08 18:19:04.621 CST [32084] LOG:  checkpoint starting: time
+2026-01-08 18:20:29.098 CST [32084] LOG:  checkpoint complete: wrote 836 buffers (5.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=84.470 s, sync=0.002 s, total=84.477 s; sync files=15, longest=0.001 s, average=0.001 s; distance=7178 kB, estimate=8587 kB; lsn=0/75F10B8, redo lsn=0/7511450
+2026-01-08 18:24:04.098 CST [32084] LOG:  checkpoint starting: time
+2026-01-08 18:24:48.816 CST [32084] LOG:  checkpoint complete: wrote 442 buffers (2.7%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=44.713 s, sync=0.002 s, total=44.718 s; sync files=14, longest=0.001 s, average=0.001 s; distance=4008 kB, estimate=8129 kB; lsn=0/7968F00, redo lsn=0/78FB798
+2026-01-08 18:29:04.857 CST [32084] LOG:  checkpoint starting: time
+2026-01-08 18:30:27.721 CST [32084] LOG:  checkpoint complete: wrote 821 buffers (5.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=82.852 s, sync=0.003 s, total=82.864 s; sync files=14, longest=0.001 s, average=0.001 s; distance=7117 kB, estimate=8028 kB; lsn=0/80C1468, redo lsn=0/7FEEE30
+2026-01-08 18:34:04.723 CST [32084] LOG:  checkpoint starting: time
